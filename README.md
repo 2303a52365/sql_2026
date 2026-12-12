@@ -15,4 +15,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1693-daily-leads-and-partners](https://github.com/2303a52365/sql_2026/tree/master/1693-daily-leads-and-partners) |
 | [1729-find-followers-count](https://github.com/2303a52365/sql_2026/tree/master/1729-find-followers-count) |
 | [1965-employees-with-missing-information](https://github.com/2303a52365/sql_2026/tree/master/1965-employees-with-missing-information) |
+## Two Pointers
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/2303a52365/sql_2026/tree/master/0344-reverse-string) |
+## String
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/2303a52365/sql_2026/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
